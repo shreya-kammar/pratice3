@@ -6,7 +6,9 @@ def registration_amount (c,no):
          total_entry_fee = no*200
      elif c=="industry_participants":
           total_entry_fee = no * 350
-          return total_entry_fee
+     else :
+          return 0 
+     return total_entry_fee
 
 
 
