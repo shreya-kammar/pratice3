@@ -14,5 +14,5 @@ if __name__ == "__main__":
      name = sys.argv[1]
      category = sys.argv[2]
      number_of_participant = int(sys.argv[3])
-     registration_amount( category,number_of_participant)
-     print("Name: \n",name,"category:\n",category,"number of participants: \n",number_of_participant,"Total entry fees: \n",total_entry_fee)
+     total = registration_amount( category,number_of_participant)
+     print("Name: \n",name,"category:\n",category,"number of participants: \n",number_of_participant,"Total entry fees: \n",total)
