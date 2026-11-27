@@ -1,10 +1,10 @@
 import sys 
 def registration_amount (c,no):
-     if c==student:
+     if c=="student":
           total_entry_fee = no*100
-     elif c==faculty:
+     elif c=="faculty":
          total_entry_fee = no*200
-     elif c==industry_participants:
+     elif c=="industry_participants":
           total_entry_fee = no * 350
           return total_entry_fee
 
